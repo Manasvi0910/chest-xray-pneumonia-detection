@@ -1,0 +1,19 @@
+# Full NIH dataset (not included — see README for access via Udacity workspace or Kaggle)
+Data_Entry_2017.csv
+images/
+images_*/
+*.png
+*.jpg
+*.jpeg
+
+# Intermediate training checkpoints (final model .h5 for submission should still be added explicitly)
+checkpoints/
+*.ckpt
+
+# Jupyter / Python
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.DS_Store
+venv/
+.venv/
